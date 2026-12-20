@@ -1,0 +1,25 @@
+{
+  "name": "dev.terrorized.kukkiskitchen",
+  "displayName": "Kukki's Kitchen",
+  "version": "1.0.0",
+  "description": "Kukki's cookie baking kitchen for any VRChat avatar (PC), with a guided installer. Made by Cringy & Terrorized.",
+  "url": "https://github.com/iTerrorized/dev.terrorized.kukkiskitchen",
+  "unity": "2022.3",
+  "vpmDependencies": {
+    "com.vrchat.avatars": "^3.10.0",
+    "com.vrcfury.vrcfury": ">=1.1475.0",
+    "dev.terrorized.drm": "^1.4.0"
+  },
+  "keywords": [
+    "Terrorized",
+    "Cringy",
+    "VRChat",
+    "Kitchen",
+    "Avatar"
+  ],
+  "author": {
+    "name": "Cringy & Terrorized",
+    "email": "xterrorized@outlook.com",
+    "url": "https://terrorized.dev"
+  }
+}
